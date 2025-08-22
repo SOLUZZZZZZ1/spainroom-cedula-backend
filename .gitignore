@@ -1,0 +1,22 @@
+# entorno virtual Python
+venv/
+ENV/
+env/
+
+# cache de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# logs
+*.log
+
+# configuración local
+*.env
+.env.local
+.env.*.local
+
+# backups o dumps
+*.bak
+*.swp
